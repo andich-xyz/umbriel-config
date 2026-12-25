@@ -291,6 +291,10 @@ track_layout = "global"
 "Mod+Alt+Tab" = { action = "overview-toggle spread", repeat = false }
 # Optional live window overview, independent of the workspace overview.
 # "Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
+"Mod+F9" = { action = "output-enable DP-3", repeat = false }
+"Mod+Alt+F9" = { action = "output-disable DP-3", repeat = false }
+"Mod+F10" = { action = "output-enable HDMI-A-1", repeat = false }
+"Mod+Alt+F10" = { action = "output-disable HDMI-A-1", repeat = false }
 
 # Noctalia bindings
 "Alt+Tab" = "spawn noctalia msg window-switcher"
