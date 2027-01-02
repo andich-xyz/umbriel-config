@@ -386,7 +386,6 @@ layout.client_maximize = "column"
 name = ""
 home_output = "DP-3"
 persistent = false
-layout.mode = "stacking"
 layout.gap = 0
 order = -1
 layout.client_maximize = "column"
@@ -395,7 +394,6 @@ layout.client_maximize = "column"
 name = ""
 home_output = "DP-3"
 persistent = false
-layout.mode = "stacking"
 layout.gap = 0
 order = 0
 layout.client_maximize = "column"
@@ -624,10 +622,10 @@ attach_to_parent = false
 # match.app_id = "^firefox$"
 # windowed_fullscreen = true
 
-[[window_rule]]
-match.app_id = ".*luciole.*"
-default_floating = true
-default_floating_size_px = { width = 1200, height = 800 }
+# [[window_rule]]
+# match.app_id = ".*luciole.*"
+# default_floating = true
+# default_floating_size_px = { width = 1200, height = 800 }
 
 # Give scratchpad windows their own border colors.
 # [[window_rule]]
